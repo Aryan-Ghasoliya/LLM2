@@ -1,0 +1,30 @@
+
+# LangChain Core
+langchain
+langchain-core
+
+# AI Model Integrations
+langchain-mistralai
+langchain-groq
+langchain-google-genai
+langchain_huggingface
+
+# Official API SDKs
+mistralai
+groq
+google-genai
+
+# Environment Variables
+python-dotenv
+
+# Document Processing
+langchain-community
+langchain-text-splitters
+pypdf
+
+# Vector Database
+chromadb
+faiss-cpu
+
+# Frontend
+streamlit

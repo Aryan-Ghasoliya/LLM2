@@ -1,0 +1,30 @@
+# when the model_provider is provide then thsi works
+from dotenv import load_dotenv
+from langchain.chat_models import init_chat_model
+
+load_dotenv()
+
+model = init_chat_model(
+    model="openai/gpt-oss-120b",
+    model_provider="groq",
+    temperature=0.7
+)
+
+response = model.invoke(
+    "Explain Generative AI in simple words."
+)
+
+print(response.content)
+
+# this is other pattern for providing the model
+from dotenv import load_dotenv
+
+load_dotenv()
+
+from langchain.chat_models import init_chat_model
+
+model = init_chat_model("groq:openai/gpt-oss-120b")
+
+response = model.invoke("Give a paragraph onhuman heart")
+
+print(response.content)
